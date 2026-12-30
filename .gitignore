@@ -1,0 +1,6 @@
+audio/
+models/
+
+venv*/
+__pycache__/
+.DS_Store

@@ -1,0 +1,22 @@
+# Used by every run script
+soundfile==0.14.0
+
+# run_tinyasr.py
+wasmtime==51.0.0
+
+# run_ctc.py (the last two are for --lm)
+transformers==5.27.1
+pyctcdecode==0.5.0
+kenlm==0.3.0
+
+# run_addis.py
+nemo_toolkit[asr]==3.0.0
+
+# run_ctc.py and run_addis.py (nemo_toolkit 3.0.0 fails on newer versions)
+torch==2.8.0
+torchaudio==2.8.0
+torchvision==0.23.0
+
+# Not used directly: these versions work with both pyctcdecode and nemo_toolkit
+numpy==1.26.4
+pyarrow==25.0.1

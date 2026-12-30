@@ -1,0 +1,69 @@
+
+LesanAI/Horn-ASR: 60 clips, 58 speakers, 1885 words
+  SaarAI/Amharic-ASR-v3+lm         WER 32.6 (26-39)  CER 19.2
+  SaarAI/Amharic-ASR-v3            WER 33.4 (27-39)  CER 15.5
+  TelegramMessenger/TinyASR        WER 29.9 (25-35)  CER 15.7
+  addisai/addis-scribe-streaming   WER 27.6 (23-32)  CER 13.0
+  snapwre/hohe-asr-amharic+lm      WER 28.9 (23-34)  CER 12.9
+  snapwre/hohe-asr-amharic         WER 29.4 (24-34)  CER 12.1
+    SaarAI/Amharic-ASR-v3+lm - SaarAI/Amharic-ASR-v3: -0.8 (-2.6 to +0.7)  tie
+    SaarAI/Amharic-ASR-v3+lm - TelegramMessenger/TinyASR: +2.7 (-1.2 to +7.1)  tie
+    SaarAI/Amharic-ASR-v3+lm - addisai/addis-scribe-streaming: +5.0 (+1.4 to +9.3)  addisai/addis-scribe-streaming better
+    SaarAI/Amharic-ASR-v3+lm - snapwre/hohe-asr-amharic+lm: +3.7 (+0.1 to +7.6)  snapwre/hohe-asr-amharic+lm better
+    SaarAI/Amharic-ASR-v3+lm - snapwre/hohe-asr-amharic: +3.1 (-0.7 to +7.3)  tie
+    SaarAI/Amharic-ASR-v3 - TelegramMessenger/TinyASR: +3.5 (+0.3 to +7.2)  TelegramMessenger/TinyASR better
+    SaarAI/Amharic-ASR-v3 - addisai/addis-scribe-streaming: +5.8 (+2.8 to +9.7)  addisai/addis-scribe-streaming better
+    SaarAI/Amharic-ASR-v3 - snapwre/hohe-asr-amharic+lm: +4.6 (+1.6 to +7.9)  snapwre/hohe-asr-amharic+lm better
+    SaarAI/Amharic-ASR-v3 - snapwre/hohe-asr-amharic: +4.0 (+0.3 to +8.0)  snapwre/hohe-asr-amharic better
+    TelegramMessenger/TinyASR - addisai/addis-scribe-streaming: +2.3 (+0.2 to +4.6)  addisai/addis-scribe-streaming better
+    TelegramMessenger/TinyASR - snapwre/hohe-asr-amharic+lm: +1.1 (-1.2 to +3.2)  tie
+    TelegramMessenger/TinyASR - snapwre/hohe-asr-amharic: +0.5 (-1.9 to +2.7)  tie
+    addisai/addis-scribe-streaming - snapwre/hohe-asr-amharic+lm: -1.3 (-3.0 to +0.6)  tie
+    addisai/addis-scribe-streaming - snapwre/hohe-asr-amharic: -1.9 (-3.4 to -0.2)  addisai/addis-scribe-streaming better
+    snapwre/hohe-asr-amharic+lm - snapwre/hohe-asr-amharic: -0.6 (-2.1 to +0.9)  tie
+
+google/WaxalNLP: 60 clips, 24 speakers, 1593 words
+  SaarAI/Amharic-ASR-v3+lm         WER 24.5 (18-31)  CER 11.2
+  SaarAI/Amharic-ASR-v3            WER 24.9 (18-32)  CER 11.0
+  TelegramMessenger/TinyASR        WER 25.8 (20-31)  CER 11.8
+  addisai/addis-scribe-streaming   WER 28.1 (22-35)  CER 12.7
+  snapwre/hohe-asr-amharic+lm      WER 25.7 (19-32)  CER 11.5
+  snapwre/hohe-asr-amharic         WER 27.2 (20-34)  CER 11.5
+    SaarAI/Amharic-ASR-v3+lm - SaarAI/Amharic-ASR-v3: -0.4 (-2.2 to +1.5)  tie
+    SaarAI/Amharic-ASR-v3+lm - TelegramMessenger/TinyASR: -1.3 (-3.5 to +1.0)  tie
+    SaarAI/Amharic-ASR-v3+lm - addisai/addis-scribe-streaming: -3.6 (-5.9 to -1.4)  SaarAI/Amharic-ASR-v3+lm better
+    SaarAI/Amharic-ASR-v3+lm - snapwre/hohe-asr-amharic+lm: -1.3 (-3.1 to +0.5)  tie
+    SaarAI/Amharic-ASR-v3+lm - snapwre/hohe-asr-amharic: -2.7 (-4.6 to -0.7)  SaarAI/Amharic-ASR-v3+lm better
+    SaarAI/Amharic-ASR-v3 - TelegramMessenger/TinyASR: -0.9 (-2.5 to +0.7)  tie
+    SaarAI/Amharic-ASR-v3 - addisai/addis-scribe-streaming: -3.2 (-5.2 to -1.3)  SaarAI/Amharic-ASR-v3 better
+    SaarAI/Amharic-ASR-v3 - snapwre/hohe-asr-amharic+lm: -0.9 (-2.2 to +0.5)  tie
+    SaarAI/Amharic-ASR-v3 - snapwre/hohe-asr-amharic: -2.3 (-3.7 to -1.1)  SaarAI/Amharic-ASR-v3 better
+    TelegramMessenger/TinyASR - addisai/addis-scribe-streaming: -2.3 (-4.7 to -0.1)  TelegramMessenger/TinyASR better
+    TelegramMessenger/TinyASR - snapwre/hohe-asr-amharic+lm: +0.1 (-2.0 to +2.0)  tie
+    TelegramMessenger/TinyASR - snapwre/hohe-asr-amharic: -1.4 (-3.3 to +0.5)  tie
+    addisai/addis-scribe-streaming - snapwre/hohe-asr-amharic+lm: +2.3 (+0.4 to +4.5)  snapwre/hohe-asr-amharic+lm better
+    addisai/addis-scribe-streaming - snapwre/hohe-asr-amharic: +0.9 (-0.9 to +2.8)  tie
+    snapwre/hohe-asr-amharic+lm - snapwre/hohe-asr-amharic: -1.4 (-2.7 to -0.1)  snapwre/hohe-asr-amharic+lm better
+
+snapwre/amharic-speech: 60 clips, 60 speakers, 1132 words
+  SaarAI/Amharic-ASR-v3+lm         WER 14.1 (12-17)  CER 5.3
+  SaarAI/Amharic-ASR-v3            WER 17.5 (15-20)  CER 6.0
+  TelegramMessenger/TinyASR        WER 20.0 (17-23)  CER 6.2
+  addisai/addis-scribe-streaming   WER 15.9 (13-19)  CER 6.2
+  snapwre/hohe-asr-amharic+lm      WER 16.3 (14-19)  CER 5.8
+  snapwre/hohe-asr-amharic         WER 19.3 (17-22)  CER 6.5
+    SaarAI/Amharic-ASR-v3+lm - SaarAI/Amharic-ASR-v3: -3.4 (-5.1 to -1.6)  SaarAI/Amharic-ASR-v3+lm better
+    SaarAI/Amharic-ASR-v3+lm - TelegramMessenger/TinyASR: -5.8 (-7.9 to -3.9)  SaarAI/Amharic-ASR-v3+lm better
+    SaarAI/Amharic-ASR-v3+lm - addisai/addis-scribe-streaming: -1.8 (-4.4 to +0.7)  tie
+    SaarAI/Amharic-ASR-v3+lm - snapwre/hohe-asr-amharic+lm: -2.1 (-4.0 to -0.2)  SaarAI/Amharic-ASR-v3+lm better
+    SaarAI/Amharic-ASR-v3+lm - snapwre/hohe-asr-amharic: -5.2 (-7.6 to -3.0)  SaarAI/Amharic-ASR-v3+lm better
+    SaarAI/Amharic-ASR-v3 - TelegramMessenger/TinyASR: -2.5 (-4.6 to -0.4)  SaarAI/Amharic-ASR-v3 better
+    SaarAI/Amharic-ASR-v3 - addisai/addis-scribe-streaming: +1.6 (-1.1 to +4.2)  tie
+    SaarAI/Amharic-ASR-v3 - snapwre/hohe-asr-amharic+lm: +1.2 (-0.7 to +3.4)  tie
+    SaarAI/Amharic-ASR-v3 - snapwre/hohe-asr-amharic: -1.9 (-3.5 to -0.1)  SaarAI/Amharic-ASR-v3 better
+    TelegramMessenger/TinyASR - addisai/addis-scribe-streaming: +4.1 (+1.3 to +7.1)  addisai/addis-scribe-streaming better
+    TelegramMessenger/TinyASR - snapwre/hohe-asr-amharic+lm: +3.7 (+1.6 to +6.0)  snapwre/hohe-asr-amharic+lm better
+    TelegramMessenger/TinyASR - snapwre/hohe-asr-amharic: +0.6 (-1.9 to +3.1)  tie
+    addisai/addis-scribe-streaming - snapwre/hohe-asr-amharic+lm: -0.4 (-2.6 to +2.1)  tie
+    addisai/addis-scribe-streaming - snapwre/hohe-asr-amharic: -3.4 (-6.2 to -0.8)  addisai/addis-scribe-streaming better
+    snapwre/hohe-asr-amharic+lm - snapwre/hohe-asr-amharic: -3.1 (-4.7 to -1.6)  snapwre/hohe-asr-amharic+lm better
